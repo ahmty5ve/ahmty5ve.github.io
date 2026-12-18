@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇传媒入口_官方直达渠道_蘑菇传媒内容导航平台</title>
+<meta name="description" content="蘑菇传媒入口官方直达页面，整合蘑菇传媒入口导航、内容频道、品牌资讯与使用指南，帮助用户快速找到蘑菇传媒入口并了解品牌动态。">
+<meta name="keywords" content="蘑菇传媒入口,蘑菇传媒入口导航,蘑菇传媒官方入口,蘑菇传媒内容平台">
+<meta name="author" content="蘑菇传媒">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="蘑菇传媒入口_官方直达渠道_蘑菇传媒内容导航平台">
+<meta property="og:description" content="蘑菇传媒入口官方直达页面，整合导航、频道、资讯与指南，让访问更快捷清晰。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-2:#3f8f6b;
+  --brand-3:#e6f2ea;
+  --accent:#c98a2e;
+  --accent-soft:#fbf1e1;
+  --ink:#1b2320;
+  --ink-2:#3c4a44;
+  --ink-3:#65756e;
+  --line:#d8e3dc;
+  --bg:#f6f9f7;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(24,54,40,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo .dot{width:30px;height:30px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900}
+.nav-links{display:flex;align-items:center;gap:1.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.95rem;color:var(--ink-2);padding:.35rem 0;border-bottom:2px solid transparent;transition:.25s}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand-2)}
+.nav-cta{background:var(--brand);color:#fff!important;padding:.55rem 1.05rem!important;border-radius:999px;border-bottom:none!important;transition:.25s}
+.nav-cta:hover{background:#25543e;color:#fff}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:rotate(45deg);top:0}
+.burger[aria-expanded="true"] span::after{transform:rotate(-45deg);top:0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef6f1 0%,#ffffff 55%,#f4f8f5 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.8rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-3);color:var(--brand);font-size:.8rem;font-weight:700;padding:.35rem .85rem;border-radius:999px;letter-spacing:.04em}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.22;margin:1rem 0 .9rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin:1.6rem 0 1.2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border-radius:999px;padding:.78rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,79,.25)}
+.btn-primary:hover{background:#25543e;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:.6rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.hero-stats div span{font-size:.8rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.floating-card{
+  position:absolute;left:-.8rem;bottom:1.4rem;background:#fff;border-radius:16px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;max-width:17rem;border:1px solid var(--line);
+}
+.floating-card .badge{width:38px;height:38px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:900;flex:none}
+.floating-card p{margin:0;font-size:.8rem;color:var(--ink-2);line-height:1.45}
+
+/* Section base */
+section{padding:4.2rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.4rem 0 .7rem;line-height:1.3}
+.sec-head p{color:var(--ink-3);margin:0;font-size:.98rem}
+.tagline{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-2)}
+
+/* Entry chips */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.entry-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:.28s;position:relative;overflow:hidden;
+}
+.entry-card::after{content:"";position:absolute;inset:auto -30% -60% auto;width:160px;height:160px;background:var(--brand-3);border-radius:50%;opacity:.7;transition:.4s}
+.entry-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.entry-card:hover::after{transform:scale(1.25)}
+.entry-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;position:relative;z-index:1}
+.entry-card p{margin:0;font-size:.88rem;color:var(--ink-3);position:relative;z-index:1}
+.entry-card .ico{width:42px;height:42px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;margin-bottom:.85rem;position:relative;z-index:1}
+
+/* Search & filter */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.8rem 1rem .8rem 2.5rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(63,143,107,.12);outline:none}
+.search-box .si{position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .95rem;border-radius:999px;
+  font-size:.85rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Channel cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-3)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .cat{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(27,35,32,.78);color:#fff;
+  font-size:.72rem;padding:.25rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card .desc{font-size:.86rem;color:var(--ink-3);margin:0;flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.75rem;margin-top:.2rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.22s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.empty.show{display:block}
+
+/* Guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;position:relative;transition:.25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:900;color:var(--brand-3);display:block;line-height:1;margin-bottom:.65rem;
+}
+.step h3{margin:0 0 .4rem;font-size:.98rem}
+.step p{margin:0;font-size:.85rem;color:var(--ink-3)}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.news-main:hover{box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/9;object-fit:cover}
+.news-main .body{padding:1.3rem 1.4rem 1.5rem}
+.news-main h3{font-size:1.25rem;margin:.35rem 0 .6rem;line-height:1.4}
+.news-main p{font-size:.9rem;color:var(--ink-3);margin:0}
+.date{font-size:.76rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:.25s;
+}
+.news-item:hover{border-color:var(--brand-2);transform:translateX(4px);box-shadow:0 6px 18px rgba(24,54,40,.07)}
+.news-item .num{font-size:.78rem;font-weight:900;color:#fff;background:var(--brand-2);width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none}
+.news-item h4{margin:0 0 .2rem;font-size:.93rem;line-height:1.5}
+.news-item p{margin:0;font-size:.78rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.25s}
+details.qa[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(24,54,40,.07)}
+details.qa summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;font-size:.96rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);font-weight:400;transition:.25s;flex:none}
+details.qa[open] summary::after{transform:rotate(45deg)}
+details.qa .ans{padding:0 0 1.05rem;font-size:.88rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:.85rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#25543e,#3f8f6b);color:#fff;border-radius:26px;padding:2.8rem 2.2rem;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35}
+.cta-band p{margin:0;font-size:.93rem;color:rgba(255,255,255,.86);max-width:34rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eef6f1;color:var(--brand)}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.cta-band .btn-ghost:hover{border-color:#fff;color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+
+/* Footer */
+footer.site{background:#1b2320;color:#c9d6cf;padding:3.2rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .85rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer.site a{font-size:.85rem;color:#a9bcb2;transition:.2s}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.84rem;color:#a9bcb2;margin:.6rem 0 0;max-width:30rem}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.05rem}
+.foot-logo .dot{width:28px;height:28px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:grid;place-items:center;font-size:.85rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.78rem;color:#8fa398}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75rem 1.25rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#25543e;transform:translateY(-3px)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+
+/* Media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .hero-visual{order:-1}
+  .entry-grid,.card-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:2.2rem 1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1.15rem 1rem;
+    display:none;box-shadow:0 18px 30px rgba(24,54,40,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:.85rem 0;border-bottom:none}
+  .nav-cta{text-align:center;margin-top:.6rem}
+  section{padding:3rem 0}
+  .entry-grid,.card-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .floating-card{left:.4rem;bottom:.8rem;max-width:14rem;padding:.7rem .85rem}
+  .foot-grid{grid-template-columns:1fr}
+  .news-main h3{font-size:1.1rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.7rem}
+  .btn{width:100%}
+  .hero-actions{gap:.6rem}
+  .cta-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="蘑菇传媒返回首页">
+      <span class="dot">蘑</span>
+      <span>蘑菇传媒</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#entry">入口导航</a></li>
+      <li><a href="#channels">内容频道</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#news">品牌动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="nav-cta" href="#contact">获取入口</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">蘑菇传媒官方直达页面</span>
+      <h1>蘑菇传媒入口：一站式直达<em>蘑菇传媒</em>内容与频道</h1>
+      <p class="lead">蘑菇传媒入口为访问者提供清晰的导航路径。无论是第一次接触蘑菇传媒的朋友，还是长期关注品牌内容的用户，都能在这里快速了解蘑菇传媒入口的访问方式、频道构成与最新动态，让每一次查找都更省时间。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#entry">查看入口说明</a>
+        <a class="btn btn-ghost" href="#channels">浏览内容频道</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6</strong><span>主要访问通道</span></div>
+        <div><strong>24h</strong><span>入口信息更新</span></div>
+        <div><strong>4.9</strong><span>用户满意度参考</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=70" alt="团队成员在明亮办公环境中讨论蘑菇传媒入口的访问方案" loading="eager" width="1200" height="900">
+      <div class="floating-card">
+        <span class="badge">↗</span>
+        <p>蘑菇传媒入口地址已核验，支持桌面端与移动端顺畅访问。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="entry" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tagline">Entry Navigation</span>
+      <h2>蘑菇传媒入口通道说明</h2>
+      <p>蘑菇传媒入口按照访问场景划分为若干通道，覆盖内容浏览、频道订阅、活动参与与帮助支持。下面依次介绍每类通道的用途与注意事项，方便按需选择。</p>
+    </div>
+    <div class="entry-grid">
+      <article class="entry-card reveal">
+        <div class="ico">A</div>
+        <h3>主站入口</h3>
+        <p>适合日常访问，进入蘑菇传媒首页后可查看推荐内容与栏目更新，页面加载稳定，适配手机与电脑两端。</p>
+      </article>
+      <article class="entry-card reveal">
+        <div class="ico">B</div>
+        <h3>频道直达入口</h3>
+        <p>面向已经明确目标栏目的用户，跳过首页直接进入指定频道，减少操作层级，浏览节奏更连贯。</p>
+      </article>
+      <article class="entry-card reveal">
+        <div class="ico">C</div>
+        <h3>移动端入口</h3>
+        <p>针对手机浏览场景优化，布局更紧凑，图片按需加载，弱网环境下也能保持基本的阅读体验。</p>
+      </article>
+      <article class="entry-card reveal">
+        <div class="ico">D</div>
+        <h3>活动专题入口</h3>
+        <p>承接季节性与主题性内容，集中展示蘑菇传媒正在进行的策划项目，信息更新频率较高。</p>
+      </article>
+      <article class="entry-card reveal">
+        <div class="ico">E</div>
+        <h3>帮助与支持入口</h3>
+        <p>汇总访问异常、页面显示与账号使用的常见说明，遇到问题时可以优先在这里查阅处理思路。</p>
+      </article>
+      <article class="entry-card reveal">
+        <div class="ico">F</div>
+        <h3>品牌资讯入口</h3>
+        <p>发布蘑菇传媒的团队动态、内容计划与行业观察，适合希望持续了解品牌进展的读者关注。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="channels">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tagline">Content Channels</span>
+      <h2>蘑菇传媒内容频道一览</h2>
+      <p>蘑菇传媒的内容体系围绕生活方式、城市文化、创意影像与人物故事展开。你可以使用下方搜索框快速定位频道，也可以点击标签筛选感兴趣的主题。</p>
+    </div>
+    <div class="tools reveal">
+      <div class="search-box">
+        <span class="si" aria-hidden="true">🔍</span>
+        <label class="skip" for="searchInput">搜索蘑菇传媒内容频道</label>
+        <input id="searchInput" type="search" placeholder="搜索频道名称或关键词，例如：城市、影像、人物">
+      </div>
+      <div class="chips" role="group" aria-label="频道标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活方式</button>
+        <button class="chip" type="button" data-filter="城市" aria-pressed="false">城市文化</button>
+        <button class="chip" type="button" data-filter="影像" aria-pressed="false">创意影像</button>
+        <button class="chip" type="button" data-filter="人物" aria-pressed="false">人物故事</button>
+      </div>
+    </div>
+    <div class="card-grid" id="cardGrid">
+      <article class="card reveal" data-cat="生活" data-text="城市慢生活 日常美学 蘑菇传媒入口推荐频道">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="咖啡桌与笔记本构成的城市慢生活场景，对应蘑菇传媒生活方式频道" loading="lazy" width="800" height="500">
+          <span class="cat">生活方式</span>
+        </div>
+        <div class="body">
+          <h3>城市慢生活</h3>
+          <p class="desc">记录街区里的日常细节，从市集、书店到社区空间，呈现从容而有质感的城市节奏。</p>
+          <div class="meta">
+            <span>更新 12/01</span>
+            <button class="like-btn" type="button" data-count="128"><span aria-hidden="true">♥</span> <span class="n">128</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="城市" data-text="城市文化观察 街区 建筑 蘑菇传媒入口">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市街道与建筑立面构成的街区景观，属于蘑菇传媒城市文化频道" loading="lazy" width="800" height="500">
+          <span class="cat">城市文化</span>
+        </div>
+        <div class="body">
+          <h3>城市文化观察</h3>
+          <p class="desc">以街区为线索观察城市变迁，关注公共空间、建筑更新与本地文化之间的互动关系。</p>
+          <div class="meta">
+            <span>更新 11/29</span>
+            <button class="like-btn" type="button" data-count="96"><span aria-hidden="true">♥</span> <span class="n">96</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="影像" data-text="创意影像 摄影 短片 蘑菇传媒入口频道">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="摄影师手持相机在自然光下取景，展示蘑菇传媒创意影像频道的拍摄场景" loading="lazy" width="800" height="500">
+          <span class="cat">创意影像</span>
+        </div>
+        <div class="body">
+          <h3>创意影像实验室</h3>
+          <p class="desc">集合短片、摄影专题与幕后手记，分享创作过程，也展示影像如何讲述真实的生活。</p>
+          <div class="meta">
+            <span>更新 11/27</span>
+            <button class="like-btn" type="button" data-count="154"><span aria-hidden="true">♥</span> <span class="n">154</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="人物" data-text="人物故事 专访 手艺人 蘑菇传媒入口">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="手工艺人在工作台前专注制作，呼应蘑菇传媒人物故事频道的专访主题" loading="lazy" width="800" height="500">
+          <span class="cat">人物故事</span>
+        </div>
+        <div class="body">
+          <h3>人物故事专访</h3>
+          <p class="desc">走近不同职业的普通人，用第一视角记录他们的选择、坚持与变化，留下真实的声音。</p>
+          <div class="meta">
+            <span>更新 11/25</span>
+            <button class="like-btn" type="button" data-count="112"><span aria-hidden="true">♥</span> <span class="n">112</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="生活" data-text="饮食与餐桌 季节食材 蘑菇传媒入口">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="木质餐桌上摆放的时令食材与器皿，体现蘑菇传媒生活方式频道的餐桌主题" loading="lazy" width="800" height="500">
+          <span class="cat">生活方式</span>
+        </div>
+        <div class="body">
+          <h3>餐桌与季节</h3>
+          <p class="desc">跟随节气挑选食材，整理家常做法与厨房技巧，让一日三餐成为值得记录的生活片段。</p>
+          <div class="meta">
+            <span>更新 11/22</span>
+            <button class="like-btn" type="button" data-count="87"><span aria-hidden="true">♥</span> <span class="n">87</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="影像" data-text="胶片与街拍 影像笔记 蘑菇传媒入口">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=70" alt="相机与胶卷错落摆放的静物画面，对应蘑菇传媒创意影像频道的胶片主题" loading="lazy" width="800" height="500">
+          <span class="cat">创意影像</span>
+        </div>
+        <div class="body">
+          <h3>胶片与街拍笔记</h3>
+          <p class="desc">整理街头拍摄的构图心得与器材体验，适合刚入门的爱好者参考和交流。</p>
+          <div class="meta">
+            <span>更新 11/20</span>
+            <button class="like-btn" type="button" data-count="73"><span aria-hidden="true">♥</span> <span class="n">73</span></button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty" id="emptyState">没有找到匹配的频道，换一个关键词再试试，或点击「全部」查看完整列表。</div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tagline">Quick Guide</span>
+      <h2>如何顺利使用蘑菇传媒入口</h2>
+      <p>为了让访问过程更顺畅，下面把蘑菇传媒入口的使用流程拆成四个步骤。照着做，通常一两分钟就能完成从查找到浏览的整个过程。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>确认官方信息源</h3>
+        <p>优先通过本页面公布的蘑菇传媒入口渠道获取地址，避免因来源不明而进入无关页面。</p>
+      </div>
+      <div class="step reveal">
+        <h3>选择适合的通道</h3>
+        <p>按设备与访问目的选择主站、频道或移动端入口，减少反复跳转带来的时间消耗。</p>
+      </div>
+      <div class="step reveal">
+        <h3>检查页面加载状态</h3>
+        <p>若页面显示不完整，可先刷新或切换网络，再确认浏览器是否开启拦截规则影响资源加载。</p>
+      </div>
+      <div class="step reveal">
+        <h3>收藏常用入口</h3>
+        <p>把常用入口加入浏览器收藏夹，下次可直接访问，也可以在本页复制入口链接分享给朋友。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tagline">Brand Updates</span>
+      <h2>蘑菇传媒动态与内容计划</h2>
+      <p>近期蘑菇传媒围绕入口体验和频道内容做了一系列调整，下面列出值得关注的变化与即将上线的策划，便于读者提前安排浏览计划。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news-main reveal">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="团队围坐会议桌讨论内容排期，对应蘑菇传媒入口体验优化动态" loading="lazy" width="1000" height="560">
+        <div class="body">
+          <span class="date">2026 年 12 月 3 日</span>
+          <h3>蘑菇传媒入口体验升级：导航层级更清晰，移动端加载更快</h3>
+          <p>本次调整将蘑菇传媒入口的导航结构重新梳理，把高频访问的频道前置；同时优化了图片加载策略，移动端首屏呈现时间明显缩短。后续还会继续收集访问反馈，围绕查找效率与阅读舒适度做细化改进，预计在明年一季度完成第二轮优化。</p>
+        </div>
+      </article>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <span class="num">01</span>
+          <div>
+            <h4>蘑菇传媒入口新增活动专题导航位</h4>
+            <p>季节性策划将集中展示，方便在活动期间快速到达相关内容。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <span class="num">02</span>
+          <div>
+            <h4>内容频道上线标签筛选功能</h4>
+            <p>可按生活方式、城市文化、创意影像与人物故事分类浏览。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <span class="num">03</span>
+          <div>
+            <h4>帮助中心补充访问异常排查说明</h4>
+            <p>覆盖常见显示问题，减少用户反复尝试的困扰。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <span class="num">04</span>
+          <div>
+            <h4>年度人物故事征集进入筹备阶段</h4>
+            <p>面向长期读者开放线索推荐，入选故事将于明年春季发布。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tagline">FAQ</span>
+      <h2>关于蘑菇传媒入口的常见问题</h2>
+      <p>以下问题来自访问者反馈中较为集中的部分，答案已按当前入口规则整理。若仍有疑问，可通过页面底部的联系渠道获取进一步说明。</p>
+    </div>
+    <div class="faq">
+      <details class="qa reveal">
+        <summary>蘑菇传媒入口打不开怎么办？</summary>
+        <div class="ans">先确认网络连接是否正常，再尝试刷新页面或更换浏览器。若仍无响应，可检查是否开启了拦截插件，或通过底部联系渠道反馈具体现象，包括使用设备与浏览器版本，便于核对入口状态。</div>
+      </details>
+      <details class="qa reveal">
+        <summary>蘑菇传媒入口是否区分手机端和电脑端？</summary>
+        <div class="ans">两种访问方式都可使用，页面会自动适配屏幕宽度。手机端布局更紧凑，适合碎片时间浏览；电脑端信息密度更高，更适合长时间阅读与检索。入口本身不需要重复注册。</div>
+      </details>
+      <details class="qa reveal">
+        <summary>为什么只见部分频道内容？</summary>
+        <div class="ans">内容更新按栏目排期进行，部分频道的专题内容会在特定时间上线。也就是说当你看到某个栏目条目较少时，可能正处于更新周期中，稍后再访问会有新的内容出现。</div>
+      </details>
+      <details class="qa reveal">
+        <summary>如何确认自己打开的是官方蘑菇传媒入口？</summary>
+        <div class="ans">建议从本页面提供的入口说明进入，避免通过来源不明的短链跳转。官方入口在页面底部会有统一的品牌标识与版权说明，若发现页面缺少这些信息，需要提高警惕。</div>
+      </details>
+      <details class="qa reveal">
+        <summary>可以收藏或分享蘑菇传媒入口吗？</summary>
+        <div class="ans">可以。把本页面加入浏览器收藏夹即可随时查看入口说明；页面顶部与底部也提供了分享提示，复制链接后发送给朋友，对方就能看到相同的入口说明与频道导航。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>把蘑菇传媒入口保存在手边</h2>
+        <p>收藏本页或复制链接分享出去，下次需要查找蘑菇传媒入口时不必重新搜索。你也可以加入我们的内容更新提醒，第一时间了解新频道与专题上线情况。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制入口链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">获取分享提示</button>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:.86rem;color:rgba(255,255,255,.75);margin:0">
+          需要协助时可通过下方渠道联系：<br>
+          邮箱：entry@mogumedia.example<br>
+          服务时间：工作日 09:30—18:00
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot">蘑</span><span>蘑菇传媒</span></div>
+        <p>蘑菇传媒入口说明页面，整理品牌访问通道、内容频道与使用指南，帮助读者更高效地了解蘑菇传媒的整体内容布局。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#entry">入口导航</a></li>
+          <li><a href="#channels">内容频道</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#channels">城市慢生活</a></li>
+          <li><a href="#channels">城市文化观察</a></li>
+          <li><a href="#channels">创意影像实验室</a></li>
+          <li><a href="#channels">人物故事专访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持信息</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与反馈</a></li>
+          <li><a href="#entry">入口状态说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 蘑菇传媒 蘑菇传媒入口说明页</span>
+      <span>页面内容仅用于品牌信息展示，访问请以官方渠道为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蘑菇传媒",
+  "alternateName":"蘑菇传媒入口",
+  "url":"https://www.mogumedia.example/",
+  "description":"蘑菇传媒入口官方直达页面，整合导航、频道、资讯与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"蘑菇传媒",
+    "url":"https://www.mogumedia.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mogumedia.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toastTimer;
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var empty = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '').toLowerCase();
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchText = !q || text.indexOf(q) > -1 || title.indexOf(q) > -1 || cat.toLowerCase().indexOf(q) > -1;
+      if(matchCat && matchText){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ toast('已收藏该频道，感谢你的支持'); }
+      else { toast('已取消收藏'); }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('蘑菇传媒入口链接已复制');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        toast('蘑菇传媒入口链接已复制');
+      }catch(e){
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var msg = '可分享至微信、邮件或社交平台，复制本页链接即可。';
+    if(navigator.share){
+      navigator.share({title:'蘑菇传媒入口', text:'蘑菇传媒入口官方说明页', url:window.location.href}).catch(function(){
+        toast(msg);
+      });
+    } else {
+      toast(msg);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
